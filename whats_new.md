@@ -1,5 +1,10 @@
 # EASI Notebooks - What's new <img align="right" src="resources/csiro_easi_logo.png">
 
+### 2026-12-22
+
+- Add OPERA Sentinel-1 RTC notebook, `notebooks/data_products/opera-rtc-s1.ipynb`
+- Add `earthdata_login()` and `configure_earthdata_s3()` to `easi-tools`, to load NASA Earthdata Cloud products in place and renew their one-hour S3 credentials
+
 ### 2026-03-01
 
 - Add NISAR GSLC notebook, `notebooks/data_products/nisar-gslc.ipynb`
