@@ -26,6 +26,7 @@ from easi_tools import EasiDefaults, initialize_dask, mostcommon_crs, xarray_obj
 |--------|---------|
 | `deployments.py` | `EasiDefaults` class: deployment-specific config lookup (region, database, products, CRS) |
 | `notebook_utils.py` | `heading()`, `display_table()`, Dask initialization (`initialize_dask()`), dashboard helpers |
+| `earthdata.py` | `earthdata_login()`, `configure_earthdata_s3()`: read NASA Earthdata Cloud products in place, with automatic renewal of the one-hour S3 credentials |
 | `load_s2l2a.py` | Sentinel-2 L2A offset/scaling corrections for COG data from Element84 STAC |
 
 ## Critical Patterns
