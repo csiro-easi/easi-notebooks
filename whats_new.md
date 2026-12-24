@@ -1,5 +1,9 @@
 # EASI Notebooks - What's new <img align="right" src="resources/csiro_easi_logo.png">
 
+### 2026-12-24
+
+- Add the OPERA Sentinel-1 RTC static layers (`opera_rtc_s1_static`) to `notebooks/data_products/opera-rtc-s1.ipynb`, comparing VV with the local incidence angle
+
 ### 2026-12-22
 
 - Add OPERA Sentinel-1 RTC notebook, `notebooks/data_products/opera-rtc-s1.ipynb`
